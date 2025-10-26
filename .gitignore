@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# Env & local config
+.env
+
+# whatsapp-web.js auth/cache
+.wwebjs_auth/
+.wwebjs_cache/
+session.json
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# App data
+data/
